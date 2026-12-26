@@ -1,3 +1,4 @@
+Stat shizuku
 # User manual
 
 [[toc]]
